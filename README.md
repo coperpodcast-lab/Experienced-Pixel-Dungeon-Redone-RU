@@ -33,4 +33,5 @@ Experienced Pixel Dungeon (Redone) — это традиционный рога�
 
 ---
 *Примечание: Оригинальный репозиторий находится в архиве и не принимает Pull Request-ы. Данный проект создан по моей прихоти.*
-*[Оригинальный ReadMe.md](https://github.com/TrashboxBobylev/Experienced-Pixel-Dungeon-Redone/blob/master/README.md).
+*[Оригинальный ReadMe.md](https://github.com/TrashboxBobylev/Experienced-Pixel-Dungeon-Redone/blob/master/README.md).*
+*Если хотите работать с кодо то перейдите к оригинальным проектам и прочитайте ReadMe.md там. Я не включил ту часть записи, так как это всего лишь форк форка с переводом*
